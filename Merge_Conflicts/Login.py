@@ -7,6 +7,10 @@ class Login:
         elif not password:
             print("Password cannot be empty")
 
+               elif not password:
+            print("Password cannot be empty")
+
+
            elif username == "admin" and password == "admin123":
             print("User not authenticated successfully")
                
