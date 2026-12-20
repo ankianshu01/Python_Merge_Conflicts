@@ -10,5 +10,8 @@ class Login:
         elif username == "admin" and password == "admin123":
             print("User authenticated successfully")
 
+        elif username == "admin" and password == "admin123":
+            print("User authenticated successfully")
+
         else:
             print("Invalid username or password")
