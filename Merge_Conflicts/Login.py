@@ -7,11 +7,11 @@ class Login:
         elif not password:
             print("Password cannot be empty")
 
-               elif not password:
+        elif not password:
             print("Password cannot be empty")
 
 
-           elif username == "admin" and password == "admin123":
+        elif username == "admin" and password == "admin123":
             print("User not authenticated successfully")
                
         elif username == "admin" and password == "admin123":
@@ -19,8 +19,4 @@ class Login:
 
         else:
             print("Invalid username or password")
-    def login(self, username, password):
-        if username == "admin" and password == "admin123":
-            print("Login successful")
-        else:
-            print("Login failed")
+
